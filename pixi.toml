@@ -1,0 +1,14 @@
+[workspace]
+authors = ["Prashant <prashanthgopishetty@gmail.com>"]
+channels = ["conda-forge"]
+name = "food-delivery-app"
+platforms = ["osx-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.14.2.*"
+
+[pypi-dependencies]
+confluent-kafka = ">=2.13.0, <3"
